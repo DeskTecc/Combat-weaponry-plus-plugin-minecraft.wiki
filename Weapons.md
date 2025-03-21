@@ -62,11 +62,100 @@ All the attributes of weapons are present in the config.yml (damage, attack spee
 
    3.8 <a href="https://ibb.co/dwRnsyzT"><img src="https://i.ibb.co/8LHFnVSC/prismarine-katana.png" alt="Prismarine Katana" border="0"></a> [Prismarine Katana](#PRISMARINE-KATANA)
 
+4. [Spears](#SPEARS)
+ 
+   4.1 <a href="https://ibb.co/8gBwLLTC"><img src="https://i.ibb.co/9Hv0kkzD/wooden-spear.png" alt="Wooden Spear" border="0"></a> [Wooden Spear](#WOODEN-SPEAR)
+
+   4.2 <a href="https://ibb.co/mVQFQhHD"><img src="https://i.ibb.co/q3bFbmRy/stone-spear.png" alt="Stone Spear" border="0"></a> [Stone Spear](#STONE-SPEAR)
+ 
+   4.3 <a href="https://ibb.co/mrTSfcvn"><img src="https://i.ibb.co/spRt8V5T/golden-spear.png" alt="Golden Spear" border="0"></a> [Golden Spear](#GOLDEN-SPEAR)
+
+   4.4 <a href="https://ibb.co/C5nKb3JY"><img src="https://i.ibb.co/jvLkyPVQ/iron-spear.png" alt="Iron Spear" border="0"></a> [Iron Spear](#IRON-SPEAR)
+
+   4.5 <a href="https://ibb.co/1GLPRPd2"><img src="https://i.ibb.co/m5G2h2Xz/emerald-spear.png" alt="Emerald Spear" border="0"></a> [Emerald Spear](#EMERALD-SPEAR)
+  
+   4.6 <a href="https://ibb.co/mrZhHZB0"><img src="https://i.ibb.co/PsX15XYM/diamond-spear.png" alt="Diamond Spear" border="0"></a> [Diamond Spear](#DIAMOND-SPEAR)
+
+   4.7 <a href="https://ibb.co/qYJH9QGr"><img src="https://i.ibb.co/9HZx25Xr/netherite-spear.png" alt="Netherite Spear" border="0"></a> [Netherite Spear](#NETHERITE-SPEAR)
+
+   4.8 <a href="https://ibb.co/dRzGKvw"><img src="https://i.ibb.co/rV14yhR/prismarine-spear.png" alt="Prismarine Spear" border="0"></a> [Prismarine Spear](#PRISMARINE-SPEAR)
+
+5. [Knives](#KNIVES)
+
+	5.1 <a href="https://ibb.co/Q7Wh6y0F"><img src="https://i.ibb.co/1YCB9Fcf/wooden-knife.png" alt="Wooden Knife" border="0"></a> [Wooden Knife](#WOODEN-KNIFE)
+
+	5.2 <a href="https://ibb.co/cKNtK9h9"><img src="https://i.ibb.co/GfVkfDQD/stone-knife.png" alt="Stone Knife" border="0"></a> [Stone Knife](#STONE-KNIFE)
+
+	5.3 <a href="https://ibb.co/3Yv7TLJz"><img src="https://i.ibb.co/Wp06HYTt/golden-knife.png" alt="Golden Knife" border="0"></a> [Golden Knife](#GOLDEN-KNIFE)
+
+	5.4 <a href="https://ibb.co/rR95Zdfg"><img src="https://i.ibb.co/xtZzMF8y/iron-knife.png" alt="Iron Knife" border="0"></a> [Iron Knife](#IRON-KNIFE)
+
+	5.5 <a href="https://ibb.co/qMWdZ3bp"><img src="https://i.ibb.co/kg9xdsYX/emerald-knife.png" alt="Emerald Knife" border="0"></a> [Emerald Knife](#EMERALD-KNIFE)
+
+	5.6 <a href="https://ibb.co/hJm6TyZX"><img src="https://i.ibb.co/RkDFJ9Bh/diamond-knife.png" alt="Diamond Knife" border="0"></a> [Diamond Knife](#DIAMOND-KNIFE)
+
+	5.7 <a href="https://ibb.co/qYxrvmQ7"><img src="https://i.ibb.co/b57KkN9Q/netherite-knife.png" alt="Netherite Knife" border="0"></a> [Netherite Knife](#NETHERITE-KNIFE)
+
+	5.8 <a href="https://ibb.co/6cR3gb29"><img src="https://i.ibb.co/XfZhSp90/prismarine-knife.png" alt="Prismarine Knife" border="0"></a> [Prismarine Knife](#PRISMARINE-KNIFE)
+    
+6. [Longswords](#LONGSWORDS)
+
+	6.1 <a href="https://ibb.co/k65kCqB2"><img src="https://i.ibb.co/rfFTr502/wooden-longsword.png" alt="Wooden Longsword" border="0"></a> [Wooden Longsword](#WOODEN-LONGSWORD)
+
+	6.2 <a href="https://ibb.co/zT47ZSPd"><img src="https://i.ibb.co/RkDBcCQ8/stone-longsword.png" alt="Stone Longsword" border="0"></a> [Stone Longsword](#STONE-LONGSWORD)
+
+	6.3 <a href="https://ibb.co/JRcSWSws"><img src="https://i.ibb.co/gMrcbcLR/golden-longsword.png" alt="Golden Longsword" border="0"></a> [Golden Longsword](#GOLDEN-LONGSWORD)
+
+	6.4 <a href="https://ibb.co/Zpgyt8vR"><img src="https://i.ibb.co/Tx0zp8JD/iron-longsword.png" alt="Iron Longsword" border="0"></a> [Iron Longsword](#IRON-LONGSWORD)
+
+	6.5 <a href="https://ibb.co/7Jv27ZwN"><img src="https://i.ibb.co/HD7nmbWp/emerald-longsword.png" alt="Emerald Longsword" border="0"></a> [Emerald Longsword](#EMERALD-LONGSWORD)
+
+	6.6 <a href="https://ibb.co/ZzqB2r0Q"><img src="https://i.ibb.co/VYfgwGsF/diamond-longsword.png" alt="Diamond Longsword" border="0"></a> [Diamond Longsword](#DIAMOND-LONGSWORD)
+
+	6.7 <a href="https://ibb.co/21TKFJmx"><img src="https://i.ibb.co/Txshwyp6/netherite-longsword.png" alt="Netherite Longsword" border="0"></a> [Netherite Longsword](#NETHERITE-LONGSWORD)
+
+	6.8 <a href="https://ibb.co/Jjn3G1jM"><img src="https://i.ibb.co/hFsY46Ft/prismarine-longsword.png" alt="Prismarine Longsword" border="0"></a> [Prismarine Longsword](#PRISMARINE-LONGSWORD)
+
+7. [Rapiers](#RAPIERS)
+
+	7.1 <a href="https://ibb.co/LzVSGFJG"><img src="https://i.ibb.co/nsxrWGnW/wooden-rapier.png" alt="Wooden Rapier" border="0"></a> [Wooden Rapier](#WOODEN-RAPIER)
+
+	7.2 <a href="https://ibb.co/93SQKDD0"><img src="https://i.ibb.co/M5QFwvvH/stone-rapier.png" alt="Stone Rapier" border="0"></a> [Stone Rapier](#STONE-RAPIER)
+
+	7.3 <a href="https://ibb.co/Tx59j0jN"><img src="https://i.ibb.co/8LV1vxvQ/golden-rapier.png" alt="Golden Rapier" border="0"></a> [Golden Rapier](#GOLDEN-RAPIER)
+
+	7.4 <a href="https://ibb.co/R4G2xZn6"><img src="https://i.ibb.co/7Nxvw8cp/iron-rapier.png" alt="Iron Rapier" border="0"></a> [Iron Rapier](#IRON-RAPIER)
+
+	7.5 <a href="https://ibb.co/PZxcC19T"><img src="https://i.ibb.co/DD49Kw8G/emerald-rapier.png" alt="Emerald Rapier" border="0"></a> [Emerald Rapier](#EMERALD-RAPIER)
+
+	7.6 <a href="https://ibb.co/WNPvGyK0"><img src="https://i.ibb.co/RGBTY0HN/diamond-rapier.png" alt="Diamond Rapier" border="0"></a> [Diamond Rapier](#DIAMOND-RAPIER)
+
+	7.7 <a href="https://ibb.co/2YPssHkL"><img src="https://i.ibb.co/QjnCCtKq/netherite-rapier.png" alt="Netherite Rapier" border="0"></a> [Netherite Rapier](#NETHERITE-RAPIER)
+
+	7.8 <a href="https://ibb.co/1GpqM5JB"><img src="https://i.ibb.co/nMVcBv84/prismarine-rapier.png" alt="Prismarine Rapier" border="0"></a> [Prismarine Rapier](#PRISMARINE-RAPIER)
+
+8. [Scythes](#SCYTHES)
+
+	8.1 <a href="https://ibb.co/8nL7Yn8F"><img src="https://i.ibb.co/hxJmYx8p/wooden-scythe.png" alt="Wooden Scythe" border="0"></a> [Wooden Scythe](#WOODEN-SCYTHE)
+
+	8.2 <a href="https://ibb.co/sJqPCqQp"><img src="https://i.ibb.co/G3RJ9Rkf/stone-scythe.png" alt="Stone Scythe" border="0"></a> [Stone Scythe](#STONE-SCYTHE)
+
+	8.3 <a href="https://ibb.co/Y49RtxKv"><img src="https://i.ibb.co/NghVLMkw/golden-scythe.png" alt="Golden Scythe" border="0"></a> [Golden Scythe](#GOLDEN-SCYTHE)
+
+	8.4 <a href="https://ibb.co/KpcJNb2V"><img src="https://i.ibb.co/bMjkHQsN/iron-scythe.png" alt="Iron Scythe" border="0"></a> [Iron Scythe](#IRON-SCYTHE)
+
+	8.5 <a href="https://ibb.co/rf5BdNx5"><img src="https://i.ibb.co/n8QXPt7Q/emerald-scythe.png" alt="Emerald Scythe" border="0"></a> [Emerald Scythe](#EMERALD-SCYTHE)
+    
+	8.6 <a href="https://ibb.co/F4jKfH4r"><img src="https://i.ibb.co/s9M2DW9f/diamond-scythe.png" alt="Diamond Scythe" border="0"></a> [Diamond Scythe](#DIAMOND-SCYTHE)
+
+	8.7 <a href="https://ibb.co/LdmKkxbS"><img src="https://i.ibb.co/WvZCxkqn/netherite-scythe.png" alt="Netherite Scythe" border="0"></a> [Netherite Scythe](#NETHERITE-SCYTHE)
+	
+	8.8 <a href="https://ibb.co/RrNqgYt"><img src="https://i.ibb.co/J6q9cm8/prismarine-scythe.png" alt="Prismarine Scythe" border="0"></a> [Prismarine Scythe](#PRISMARINE-SCYTHE)
+
 
 
 # CLEAVERS
 Cleavers have a special property called **Momentum** see how it works:
-
 
 `When an attack hits an opponent while attack cooldown is between 60%-100%`
 
@@ -247,6 +336,7 @@ That property apply to all sabers.
 
 # KATANAS
 Katanas have 3 special properties:
+
 **Lightweight**:
  `Slightly increases movement speed`
 
@@ -353,3 +443,467 @@ All of these properties applies to all katanas.
 **Speed**: 1.8
 
 **MoveSpeed**: 0.03
+
+----
+
+# SPEARS
+Spears have 2 special properties:
+
+**Armor Piercing**:
+ `+5% damage for each piece of armor your opponent has (stacks multiplicatively)`
+ `Disables shields for 1 second`
+
+**Two Handed**:
+ `+30% damage if there is no item in offhand`
+
+
+All of these properties applies to all spears.
+
+----
+
+### WOODEN SPEAR
+
+<a href="https://ibb.co/8gBwLLTC"><img src="https://i.ibb.co/9Hv0kkzD/wooden-spear.png" alt="Wooden Spear" width="64px" border="0"></a>
+
+**Damage**: 1.0
+
+**Speed**: 2.5
+
+----
+
+### STONE SPEAR
+
+<a href="https://ibb.co/mVQFQhHD"><img src="https://i.ibb.co/q3bFbmRy/stone-spear.png" alt="Stone Spear" width="64px" border="0"></a>
+
+**Damage**: 1.5
+
+**Speed**: 2.5
+
+----
+
+### GOLDEN SPEAR
+
+<a href="https://ibb.co/mrTSfcvn"><img src="https://i.ibb.co/spRt8V5T/golden-spear.png" alt="Golden Spear" width="64px" border="0"></a>
+
+**Damage**: 1.0
+
+**Speed**: 2.8
+
+----
+
+### IRON SPEAR
+
+<a href="https://ibb.co/C5nKb3JY"><img src="https://i.ibb.co/jvLkyPVQ/iron-spear.png" alt="Iron Spear" width="64px" border="0"></a>
+
+**Damage**: 2.0
+
+**Speed**: 2.5
+
+----
+
+### EMERALD SPEAR
+
+<a href="https://ibb.co/1GLPRPd2"><img src="https://i.ibb.co/m5G2h2Xz/emerald-spear.png" alt="Emerald Spear" width="64px" border="0"></a>
+
+**Damage**: 2.0
+
+**Speed**: 2.8
+
+----
+
+### DIAMOND SPEAR
+
+<a href="https://ibb.co/mrZhHZB0"><img src="https://i.ibb.co/PsX15XYM/diamond-spear.png" alt="Diamond Spear" width="64px" border="0"></a>
+
+**Damage**: 3.0
+
+**Speed**: 2.5
+
+----
+
+### NETHERITE SPEAR
+
+<a href="https://ibb.co/qYJH9QGr"><img src="https://i.ibb.co/9HZx25Xr/netherite-spear.png" alt="Netherite Spear" width="64px" border="0"></a>
+
+**Damage**: 4.0
+
+**Speed**: 2.5
+
+----
+
+### PRISMARINE SPEAR
+
+<a href="https://ibb.co/dRzGKvw"><img src="https://i.ibb.co/rV14yhR/prismarine-spear.png" alt="Prismarine Spear" width="64px" border="0"></a>
+
+**Damage**: 6.0
+
+**Speed**: 2.6
+
+----
+
+# KNIVES
+
+Knives have 2 special properties:
+
+**Cutting Edge**:
+ `+100% damage to players without a chestplate`
+
+**Combo**:
+ `Getting 2 consecutive hits gives Strength I`
+
+These 2 properties applies to all knives.
+
+----
+
+### WOODEN KNIFE
+
+<a href="https://ibb.co/Q7Wh6y0F"><img src="https://i.ibb.co/1YCB9Fcf/wooden-knife.png" alt="Wooden Knife" width="64px" border="0"></a>
+
+**Damage**: 1.0
+
+**Speed**: 3.0
+
+----
+
+### STONE KNIFE
+
+<a href="https://ibb.co/cKNtK9h9"><img src="https://i.ibb.co/GfVkfDQD/stone-knife.png" alt="Stone Knife" width="64px" border="0"></a>
+
+**Damage**: 1.5
+
+**Speed**: 3.0
+
+----
+
+### GOLDEN KNIFE
+
+<a href="https://ibb.co/3Yv7TLJz"><img src="https://i.ibb.co/Wp06HYTt/golden-knife.png" alt="Golden Knife" width="64px" border="0"></a>
+
+**Damage**: 1.0
+
+**Speed**: 4.0
+
+----
+
+### IRON KNIFE
+
+<a href="https://ibb.co/rR95Zdfg"><img src="https://i.ibb.co/xtZzMF8y/iron-knife.png" alt="Iron Knife" width="64px" border="0"></a>
+
+**Damage**: 2.0
+
+**Speed**: 3.0
+
+----
+
+### EMERALD KNIFE
+
+<a href="https://ibb.co/qMWdZ3bp"><img src="https://i.ibb.co/kg9xdsYX/emerald-knife.png" alt="Emerald Knife" width="64px" border="0"></a>
+
+**Damage**: 2.0
+
+**Speed**: 4.0
+
+----
+
+### DIAMOND KNIFE
+
+<a href="https://ibb.co/hJm6TyZX"><img src="https://i.ibb.co/RkDFJ9Bh/diamond-knife.png" alt="Diamond Knife" width="64px" border="0"></a>
+
+**Damage**: 3.0
+
+**Speed**: 3.0
+
+----
+
+### NETHERITE KNIFE
+
+<a href="https://ibb.co/qYxrvmQ7"><img src="https://i.ibb.co/b57KkN9Q/netherite-knife.png" alt="Netherite Knife" width="64px" border="0"></a>
+
+**Damage**: 4.0
+
+**Speed**: 3.0
+
+----
+
+### PRISMARINE KNIFE
+
+<a href="https://ibb.co/6cR3gb29"><img src="https://i.ibb.co/XfZhSp90/prismarine-knife.png" alt="Prismarine Knife" width="64px" border="0"></a>
+
+**Damage**: 6.0
+
+**Speed**: 3.0
+
+----
+
+# LONGSWORDS
+
+Longswords have a special property called **Two Handed** see how it works:
+
+`+30% damage if there is no item in your offhand`
+
+That property apply to all longswords.
+
+----
+
+### WOODEN LONGSWORD
+
+<a href="https://ibb.co/k65kCqB2"><img src="https://i.ibb.co/rfFTr502/wooden-longsword.png" alt="Wooden Longsword" width="64px" border="0"></a>
+
+**Damage**: 4.0
+
+**Speed**: 1.2
+
+----
+
+### STONE LONGSWORD
+
+<a href="https://ibb.co/zT47ZSPd"><img src="https://i.ibb.co/RkDBcCQ8/stone-longsword.png" alt="Stone Longsword" width="64px" border="0"></a>
+
+**Damage**: 5.0
+
+**Speed**: 1.2
+
+----
+
+### GOLDEN LONGSWORD
+
+<a href="https://ibb.co/JRcSWSws"><img src="https://i.ibb.co/gMrcbcLR/golden-longsword.png" alt="Golden Longsword" width="64px" border="0"></a>
+
+**Damage**: 4.0
+
+**Speed**: 1.4
+
+----
+
+### IRON LONGSWORD
+
+<a href="https://ibb.co/Zpgyt8vR"><img src="https://i.ibb.co/Tx0zp8JD/iron-longsword.png" alt="Iron Longsword" width="64px" border="0"></a>
+
+**Damage**: 6.0
+
+**Speed**: 1.2
+
+----
+
+### EMERALD LONGSWORD
+
+<a href="https://ibb.co/7Jv27ZwN"><img src="https://i.ibb.co/HD7nmbWp/emerald-longsword.png" alt="Emerald Longsword" width="64px" border="0"></a>
+
+**Damage**: 6.0
+
+**Speed**: 1.4
+
+----
+
+### DIAMOND LONGSWORD
+
+<a href="https://ibb.co/ZzqB2r0Q"><img src="https://i.ibb.co/VYfgwGsF/diamond-longsword.png" alt="Diamond Longsword" width="64px" border="0"></a>
+
+**Damage**: 7.0
+
+**Speed**: 1.2
+
+----
+
+### NETHERITE LONGSWORD
+
+<a href="https://ibb.co/21TKFJmx"><img src="https://i.ibb.co/Txshwyp6/netherite-longsword.png" alt="Netherite Longsword" width="64px" border="0"></a>
+
+**Damage**: 8.0
+
+**Speed**: 1.2
+
+----
+
+### PRISMARINE LONGSWORD
+
+<a href="https://ibb.co/Jjn3G1jM"><img src="https://i.ibb.co/hFsY46Ft/prismarine-longsword.png" alt="Prismarine Longsword" width="64px" border="0"></a>
+
+**Damage**: 10.0
+
+**Speed**: 1.3
+
+----
+
+# RAPIERS
+
+Rapiers have a special property called **Armor Piercing** see how it works:
+
+`+5% damage for each piece of armor your opponent has (stacks multiplicatively)`
+
+`Disables shields for 2 seconds`
+
+That property apply to all rapiers.
+
+----
+
+### WOODEN RAPIER
+
+<a href="https://ibb.co/LzVSGFJG"><img src="https://i.ibb.co/nsxrWGnW/wooden-rapier.png" alt="Wooden Rapier" width="64px" border="0"></a>
+
+**Damage**: 2.0
+
+**Speed**: 1.9
+
+----
+
+### STONE RAPIER
+
+<a href="https://ibb.co/93SQKDD0"><img src="https://i.ibb.co/M5QFwvvH/stone-rapier.png" alt="Stone Rapier" width="64px" border="0"></a>
+
+**Damage**: 2.5
+
+**Speed**: 1.9
+
+----
+
+### GOLDEN RAPIER
+
+<a href="https://ibb.co/Tx59j0jN"><img src="https://i.ibb.co/8LV1vxvQ/golden-rapier.png" alt="Golden Rapier" width="64px" border="0"></a>
+
+**Damage**: 2.0
+
+**Speed**: 2.4
+
+----
+
+### IRON RAPIER
+
+<a href="https://ibb.co/R4G2xZn6"><img src="https://i.ibb.co/7Nxvw8cp/iron-rapier.png" alt="Iron Rapier" width="64px" border="0"></a>
+
+**Damage**: 3.0
+
+**Speed**: 1.9
+
+----
+
+### EMERALD RAPIER
+
+<a href="https://ibb.co/PZxcC19T"><img src="https://i.ibb.co/DD49Kw8G/emerald-rapier.png" alt="Emerald Rapier" width="64px" border="0"></a>
+
+**Damage**: 3.0
+
+**Speed**: 2.4
+
+----
+
+### DIAMOND RAPIER
+
+<a href="https://ibb.co/WNPvGyK0"><img src="https://i.ibb.co/RGBTY0HN/diamond-rapier.png" alt="Diamond Rapier" width="64px" border="0"></a>
+
+**Damage**: 4.0
+
+**Speed**: 1.9
+
+----
+
+### NETHERITE RAPIER
+
+<a href="https://ibb.co/2YPssHkL"><img src="https://i.ibb.co/QjnCCtKq/netherite-rapier.png" alt="Netherite Rapier" width="64px" border="0"></a>
+
+**Damage**: 5.0
+
+**Speed**: 1.9
+
+----
+
+### PRISMARINE RAPIER
+
+<a href="https://ibb.co/1GpqM5JB"><img src="https://i.ibb.co/nMVcBv84/prismarine-rapier.png" alt="Prismarine Rapier" width="64px" border="0"></a>
+
+**Damage**: 7.0
+
+**Speed**: 2.0
+
+----
+
+# SCYTHES
+
+Scythes have 2 special properties:
+**Two Handed**:
+ `+30% damage if there is no item in offhand`
+ 
+**Cutting Edge**:
+ `+100% damage to players without a chestplate`
+
+These properties apply to all scythes.
+
+----
+
+### WOODEN SCYTHE
+
+<a href="https://ibb.co/8nL7Yn8F"><img src="https://i.ibb.co/hxJmYx8p/wooden-scythe.png" alt="Wooden Scythe" width="64px" border="0"></a>
+
+**Damage**: 6.0
+
+**Speed**: 1.0
+
+----
+
+### STONE SCYTHE
+
+<a href="https://ibb.co/sJqPCqQp"><img src="https://i.ibb.co/G3RJ9Rkf/stone-scythe.png" alt="Stone Scythe" width="64px" border="0"></a>
+
+**Damage**: 6.5
+
+**Speed**: 1.0
+
+----
+
+### GOLDEN SCYTHE
+
+<a href="https://ibb.co/Y49RtxKv"><img src="https://i.ibb.co/NghVLMkw/golden-scythe.png" alt="Golden Scythe" width="64px" border="0"></a>
+
+**Damage**: 6.0
+
+**Speed**: 1.2
+
+----
+
+### IRON SCYTHE
+
+<a href="https://ibb.co/KpcJNb2V"><img src="https://i.ibb.co/bMjkHQsN/iron-scythe.png" alt="Iron Scythe" width="64px" border="0"></a>
+
+**Damage**: 8.0
+
+**Speed**: 1.0
+
+----
+
+### EMERALD SCYTHE
+
+<a href="https://ibb.co/rf5BdNx5"><img src="https://i.ibb.co/n8QXPt7Q/emerald-scythe.png" alt="Emerald Scythe" width="64px" border="0"></a>
+
+**Damage**: 7.0
+
+**Speed**: 1.2
+
+----
+
+### DIAMOND SCYTHE
+
+<a href="https://ibb.co/F4jKfH4r"><img src="https://i.ibb.co/s9M2DW9f/diamond-scythe.png" alt="Diamond Scythe" width="64px" border="0"></a>
+
+**Damage**: 8.0
+
+**Speed**: 1.0
+
+----
+
+### NETHERITE SCYTHE
+
+<a href="https://ibb.co/LdmKkxbS"><img src="https://i.ibb.co/WvZCxkqn/netherite-scythe.png" alt="Netherite Scythe" width="64px" border="0"></a>
+
+**Damage**: 9.0
+
+**Speed**: 1.0
+
+----
+
+### PRISMARINE SCYTHE
+
+<a href="https://ibb.co/RrNqgYt"><img src="https://i.ibb.co/J6q9cm8/prismarine-scythe.png" alt="Prismarine Scythe" width="64px" border="0"></a>
+
+**Damage**: 11.0
+
+**Speed**: 1.2
