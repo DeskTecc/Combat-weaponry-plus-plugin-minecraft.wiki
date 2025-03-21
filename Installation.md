@@ -3,7 +3,7 @@
 First of all, download the plugin via SpigotMC:
 [Spigot Page](https://www.spigotmc.org/resources/combat-weaponry-plus-continued.122437/)
 
-After that you need to put the file CombatWeaponryPlus-<version>.jar into your plugins folder
+After that you need to put the file CombatWeaponryPlus-\<version\>.jar into your plugins folder
 
 ### **IMPORTANT!**
 This plugin uses custom resourcepack, so the players will need to enable this option:
