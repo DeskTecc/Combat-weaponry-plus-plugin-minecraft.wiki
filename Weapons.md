@@ -310,7 +310,7 @@ All of these properties applies to all katanas.
 
 ### EMERALD KATANA
 
-<a href="https://ibb.co/xKDHSZm4"><img src="https://i.ibb.co/357zyKfJ/emerald-katana.png" alt="Emerald Katana" width=64px" border="0"></a>
+<a href="https://ibb.co/xKDHSZm4"><img src="https://i.ibb.co/357zyKfJ/emerald-katana.png" alt="Emerald Katana" width="64px" border="0"></a>
 
 **Damage**: 4.0
 
@@ -322,7 +322,7 @@ All of these properties applies to all katanas.
 
 ### DIAMOND KATANA
 
-<a href="https://ibb.co/zTQ4RXR5"><img src="https://i.ibb.co/0RmGMCMX/diamond-katana.png" alt="Diamond Katana" width="64px border="0"></a>
+<a href="https://ibb.co/zTQ4RXR5"><img src="https://i.ibb.co/0RmGMCMX/diamond-katana.png" alt="Diamond Katana" width="64px" border="0"></a>
 
 **Damage**: 5.0
 
